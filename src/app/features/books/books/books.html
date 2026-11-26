@@ -1,0 +1,13 @@
+
+
+<ul>
+@for (item of books(); track item.id){
+  <li>
+    {{ item.title }}<br>
+    {{ item.author }}<br>
+    {{ item.createdAt }}<br>
+  </li>
+}
+</ul>
+
+<button (click)="saveBook()">Crear</button>
